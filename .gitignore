@@ -1,0 +1,6 @@
+acervo.txt
+historico.txt
+acervo.json
+historico.json
+*.pendencias.txt
+__pycache__/
